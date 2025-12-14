@@ -1,4 +1,4 @@
-package com.example.carnet_jumpy
+package com.example.https://github.com/felice-art/carnet_jumpy
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
